@@ -7,7 +7,7 @@ e-distribución, UFD, E-redes, Viesgo…) — like the e-data project does for
 other home automation systems.
 
 - **Cloud** integration (manifest `transports: ["cloud"]`), category
-  **energy**, Gladys **5.1.0 or later**.
+  **energy**, Gladys **5.3.0 or later**.
 - **English, French, German and Spanish** everywhere: manifest, messages,
   widgets and [documentation](docs/en.md) ([fr](docs/fr.md),
   [de](docs/de.md), [es](docs/es.md)).
