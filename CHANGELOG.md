@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-05
+
 ### Changed
 
 - Declared for Spain only (`countries: ["ES"]`): the Gladys catalog of an
@@ -40,5 +42,6 @@ the notes of the version's GitHub Release.
 - `SECURITY.md`, `CLAUDE.md`, CI on Node 22 and 24, Release workflow, GitHub
   Releases and Dependabot, from the official JavaScript template.
 
-[Unreleased]: https://github.com/gboulvin/Gladys-e-data-Datadis/compare/v1.0.0...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-e-data-Datadis/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/Gladys-e-data-Datadis/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/gboulvin/Gladys-e-data-Datadis/releases/tag/v1.0.0
