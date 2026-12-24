@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Security
+
+- Update `ws` to 8.23.4 (GHSA-37g9-w4hg-h9qr).
+
 ## [1.1.0] - 2026-12-05
 
 ### Changed
