@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-24
+
 ### Security
 
 - Update `ws` to 8.23.4 (GHSA-37g9-w4hg-h9qr).
@@ -46,6 +48,7 @@ the notes of the version's GitHub Release.
 - `SECURITY.md`, `CLAUDE.md`, CI on Node 22 and 24, Release workflow, GitHub
   Releases and Dependabot, from the official JavaScript template.
 
-[Unreleased]: https://github.com/gboulvin/Gladys-e-data-Datadis/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/gboulvin/Gladys-e-data-Datadis/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/gboulvin/Gladys-e-data-Datadis/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/gboulvin/Gladys-e-data-Datadis/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/gboulvin/Gladys-e-data-Datadis/releases/tag/v1.0.0
